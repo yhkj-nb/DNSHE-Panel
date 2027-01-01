@@ -15,13 +15,13 @@ run_worker_first = ["/api/*", "/internal/*"]
 
 [[d1_databases]]
 binding = "DB"
-database_name = "shydns-console-db"
-database_id = "6a01f49c-db70-40f3-b1e6-db4a3d9afd55"
+database_name = "dnshe-panel-db"
+database_id = "723ad51a-5cc0-4b21-8980-8919a47ac1c1"
 
 # 域名助力缓存
 [[kv_namespaces]]
 binding = "ASSIST_KV"
-id = "f44739ac9544450da6f1b585fdd51fdf"
+id = "f4eb485d951749ba897306f7d7adf711"
 
 # 定时任务：**每天凌晨 3 点跑一轮**，一轮内**在预算内尽量多扫**账号（游标见 cron.ts 的 sync_cursor）。
 #
